@@ -1,0 +1,107 @@
+/* src/components/LoginForm.module.css */
+.container {
+  min-height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+  padding: 20px;
+}
+
+.formBox {
+  background: white;
+  padding: 40px;
+  border-radius: 10px;
+  width: 100%;
+  max-width: 400px;
+  box-shadow: 0 5px 15px rgba(0,0,0,0.2);
+}
+
+.formBox h2 {
+  text-align: center;
+  margin-bottom: 30px;
+  color: #333;
+}
+
+.inputGroup {
+  margin-bottom: 20px;
+}
+
+.inputGroup label {
+  display: block;
+  margin-bottom: 8px;
+  font-weight: bold;
+  color: #555;
+}
+
+.inputGroup input {
+  width: 100%;
+  padding: 10px;
+  border: 1px solid #ddd;
+  border-radius: 5px;
+  font-size: 16px;
+}
+
+.inputGroup input:focus {
+  outline: none;
+  border-color: #667eea;
+}
+
+.buttonGroup {
+  display: flex;
+  gap: 10px;
+  margin-top: 20px;
+}
+
+.buttonGroup button {
+  flex: 1;
+  padding: 10px;
+  border: none;
+  border-radius: 5px;
+  font-size: 16px;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+.buttonGroup button[type="submit"] {
+  background: #667eea;
+  color: white;
+}
+
+.buttonGroup button[type="submit"]:hover {
+  background: #5a67d8;
+}
+
+.buttonGroup button[type="button"] {
+  background: #f0f0f0;
+  color: #666;
+}
+
+.buttonGroup button[type="button"]:hover {
+  background: #e0e0e0;
+}
+
+.submittedData {
+  margin-top: 30px;
+  padding: 20px;
+  background: #f8f9fa;
+  border-radius: 5px;
+  border-left: 4px solid #28a745;
+}
+
+.submittedData h3 {
+  color: #28a745;
+  margin-bottom: 15px;
+}
+
+.submittedData p {
+  margin: 10px 0;
+  padding: 5px 0;
+  border-bottom: 1px solid #e0e0e0;
+}
+
+.submittedData strong {
+  display: inline-block;
+  width: 80px;
+  color: #555;
+}
